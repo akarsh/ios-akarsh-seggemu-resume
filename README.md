@@ -31,8 +31,8 @@ The resume is maintained in a JSON format following resume JSON structure.
 
 ## Requirements
 
-- iOS 9+
-- Xcode 10+
+- iOS 17+
+- Xcode 27+
 - Swift 4+
 
 ### Credits
