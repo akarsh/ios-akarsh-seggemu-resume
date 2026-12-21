@@ -1,7 +1,11 @@
 name: build-and-test-on-push
 run-name: Build and Test on Push
 
-on: push
+on:
+  push:
+    branches:
+      - main
+      - develop
 
 jobs:
   build:
