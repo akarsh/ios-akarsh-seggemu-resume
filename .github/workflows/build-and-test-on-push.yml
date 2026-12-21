@@ -1,7 +1,11 @@
 name: build-and-test-on-push
 run-name: Build and Test on Push
 
-on: push
+on:
+  push:
+    branches:
+      - main
+      - develop
 
 jobs:
   build:
@@ -10,7 +14,7 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Xcode
         run: sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer
@@ -18,18 +22,18 @@ jobs:
       - name: Install xcpretty
         run: gem install xcpretty
 
-      - name: Test
+      - name: Build and test
         run: |
           set -o pipefail
           xcodebuild test \
             -project "akarsh seggemu resume.xcodeproj" \
             -scheme "akarsh seggemu resume" \
             -sdk iphonesimulator \
-            -destination "platform=iOS Simulator,name=iPhone 11" \
+            -destination "platform=iOS Simulator,name=iPhone 17" \
             -UseModernBuildSystem=NO | xcpretty --color
 
       - name: Upload Coverage report to Codecov
         if: success()
-        uses: codecov/codecov-action@v5
+        uses: codecov/codecov-action@v7
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
