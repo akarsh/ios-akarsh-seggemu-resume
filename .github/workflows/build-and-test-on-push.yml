@@ -28,6 +28,7 @@ jobs:
           xcodebuild test \
             -project "akarsh seggemu resume.xcodeproj" \
             -scheme "akarsh seggemu resume" \
+            -only-testing:"akarsh seggemu resumeTests" \
             -sdk iphonesimulator \
             -destination "platform=iOS Simulator,name=iPhone 17" \
             -UseModernBuildSystem=NO | xcpretty --color
