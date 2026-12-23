@@ -3,7 +3,7 @@
 # iOS - Resume application project
 
 [![Swift](https://img.shields.io/badge/Swift-4.2-orange.svg)](https://swift.org)
-[![Xcode](https://img.shields.io/badge/Xcode-10.0-blue.svg)](https://developer.apple.com/xcode)
+[![Xcode](https://img.shields.io/badge/Xcode-27-blue.svg)](https://developer.apple.com/xcode)
 [![codecov](https://codecov.io/gh/akarsh/ios-akarsh-seggemu-resume/branch/master/graph/badge.svg)](https://codecov.io/gh/akarsh/ios-akarsh-seggemu-resume)
 
 This project is developed to show the resume in iOS.
